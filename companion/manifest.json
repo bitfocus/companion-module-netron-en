@@ -11,11 +11,11 @@
 	"bugs": "https://github.com/bitfocus/companion-module-netron-en/issues",
 	"maintainers": [
 		{
-			"name": "Joseph Adams",
-			"email": "josephdadams@gmail.com"
+			"name": "Christopher Karras",
+			"email": "ckarras11@gmail.com"
 		}
 	],
-	"legacyIds": ["kipro"],
+	"legacyIds": [],
 	"runtime": {
 		"type": "node26",
 		"api": "nodejs-ipc",
